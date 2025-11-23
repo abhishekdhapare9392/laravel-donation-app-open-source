@@ -44,6 +44,8 @@ The Donation Management System is a full-featured platform designed to streamlin
 - **Advanced Reports**: Generate detailed reports with date filters, volunteer-wise analysis, and CSV export
 - **Receipt Management**: View and manage all generated receipts
 
+![Admin Dashboard](screenshots/admin_dashboard.png)
+
 ### Volunteer Features
 
 - **Donation Collection Wizard**: Step-by-step process for collecting donations
@@ -51,6 +53,8 @@ The Donation Management System is a full-featured platform designed to streamlin
 - **Donation History**: View personal collection history with search and filtering
 - **Receipt Generation**: Instant digital receipt generation with unique receipt numbers
 - **Organization Assignment**: Work with assigned organizations
+
+![Donation Wizard](screenshots/donation_wizard.png)
 
 ### General Features
 
