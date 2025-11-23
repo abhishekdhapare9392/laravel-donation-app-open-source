@@ -25,6 +25,8 @@ A comprehensive web application for managing donations, organizations, and volun
 
 The Donation Management System is a full-featured platform designed to streamline the donation collection and management process. It supports multiple organizations, volunteer management, real-time tracking, and comprehensive reporting capabilities.
 
+![Landing Page](screenshots/landing.png)
+
 ### Key Capabilities
 
 - **Multi-Organization Support**: Manage multiple charitable organizations from a single platform
@@ -61,6 +63,8 @@ The Donation Management System is a full-featured platform designed to streamlin
 - **Modern UI**: Beautiful, responsive design with dark mode support
 - **Real-time Updates**: Livewire-powered real-time interface updates
 - **Secure Authentication**: Role-based access control with secure password hashing
+
+![Login Page](screenshots/login.png)
 - **Session Management**: Secure session handling with remember me functionality
 - **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
 
